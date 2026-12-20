@@ -1,60 +1,60 @@
-[submodule "Laboratorios/Capa-de-Aplicacion-y-Capa-Fisica-AYSR/AYSR-6L"]
-	path = Laboratorios/Capa-de-Aplicacion-y-Capa-Fisica-AYSR/AYSR-6L
-	url = https://github.com/JuanGuayazanC/Capa-de-Aplicacion-y-Capa-Fisica-AYSR.git
-	branch = main
-[submodule "Laboratorios/Capa-de-Aplicacion-y-Capa-Fisica-AYSR/AYSR-5L"]
-	path = Laboratorios/Capa-de-Aplicacion-y-Capa-Fisica-AYSR/AYSR-5L
-	url = https://github.com/JuanGuayazanC/Capa-de-Aplicacion-y-Capa-Fisica-AYSR-5L.git
-	branch = main
-[submodule "Laboratorios/Capa-de-Enlace-y-Aplicacion-AYSR/AYSR-6L"]
-	path = Laboratorios/Capa-de-Enlace-y-Aplicacion-AYSR/AYSR-6L
-	url = https://github.com/JuanGuayazanC/Capa-de-Enlace-y-Aplicacion-AYSR.git
-	branch = main
-[submodule "Laboratorios/Capa-de-Enlace-y-Aplicacion-AYSR/AYSR-5L"]
-	path = Laboratorios/Capa-de-Enlace-y-Aplicacion-AYSR/AYSR-5L
-	url = https://github.com/JuanGuayazanC/Capa-de-Enlace-y-Aplicacion-AYSR-5L.git
-	branch = main
-[submodule "Laboratorios/Infraestructura-Basica-y-Capa-de-Red-AYSR/AYSR-6L"]
-	path = Laboratorios/Infraestructura-Basica-y-Capa-de-Red-AYSR/AYSR-6L
-	url = https://github.com/JuanGuayazanC/Infraestructura-Basica-y-Capa-de-Red-AYSR.git
-	branch = main
-[submodule "Laboratorios/Infraestructura-Basica-y-Capa-de-Red-AYSR/AYSR-5L"]
-	path = Laboratorios/Infraestructura-Basica-y-Capa-de-Red-AYSR/AYSR-5L
-	url = https://github.com/JuanGuayazanC/Infraestructura-Basica-y-Capa-de-Red-AYSR-5L.git
-	branch = main
-[submodule "Laboratorios/Plataforma-Base-y-Servidor-DNS-AYSR/AYSR-6L"]
-	path = Laboratorios/Plataforma-Base-y-Servidor-DNS-AYSR/AYSR-6L
-	url = https://github.com/JuanGuayazanC/Plataforma-Base-y-Servidor-DNS-AYSR.git
-	branch = main
-[submodule "Laboratorios/Plataforma-Base-y-Servidor-DNS-AYSR/AYSR-5L"]
-	path = Laboratorios/Plataforma-Base-y-Servidor-DNS-AYSR/AYSR-5L
-	url = https://github.com/JuanGuayazanC/Plataforma-Base-y-Servidor-DNS-AYSR-5L.git
-	branch = main
-[submodule "Laboratorios/Protocolos-de-Red-para-Bases-de-Datos-AYSR/AYSR-6L"]
-	path = Laboratorios/Protocolos-de-Red-para-Bases-de-Datos-AYSR/AYSR-6L
-	url = https://github.com/JuanGuayazanC/Protocolos-de-Red-para-Bases-de-Datos-AYSR.git
-	branch = main
-[submodule "Laboratorios/Protocolos-de-Red-para-Bases-de-Datos-AYSR/AYSR-5L"]
-	path = Laboratorios/Protocolos-de-Red-para-Bases-de-Datos-AYSR/AYSR-5L
-	url = https://github.com/JuanGuayazanC/Protocolos-de-Red-para-Bases-de-Datos-AYSR-5L.git
-	branch = main
-[submodule "Laboratorios/Servidores-Web-Nginx-y-Apache-AYSR/AYSR-6L"]
-	path = Laboratorios/Servidores-Web-Nginx-y-Apache-AYSR/AYSR-6L
-	url = https://github.com/JuanGuayazanC/Servidores-Web-Nginx-y-Apache-AYSR.git
-	branch = main
-[submodule "Laboratorios/Servidores-Web-Nginx-y-Apache-AYSR/AYSR-5L"]
-	path = Laboratorios/Servidores-Web-Nginx-y-Apache-AYSR/AYSR-5L
-	url = https://github.com/JuanGuayazanC/Servidores-Web-Nginx-y-Apache-AYSR-5L.git
-	branch = main
-[submodule "Laboratorios/Creacion-de-Instancia-EC2-en-AWS-AYSR"]
-	path = Laboratorios/Creacion-de-Instancia-EC2-en-AWS-AYSR
+[submodule "Laboratorios/2025-2/Creacion-de-Instancia-EC2-en-AWS-AYSR"]
+	path = Laboratorios/2025-2/Creacion-de-Instancia-EC2-en-AWS-AYSR
 	url = https://github.com/JuanGuayazanC/Creacion-de-Instancia-EC2-en-AWS-AYSR.git
 	branch = main
-[submodule "Laboratorios/Configuracion-de-SO-y-Shell-Scripting-AYSR"]
-	path = Laboratorios/Configuracion-de-SO-y-Shell-Scripting-AYSR
+[submodule "Laboratorios/2025-2/Servidor-DNS-BIND-en-Slackware-y-Solaris-AYSR"]
+	path = Laboratorios/2025-2/Servidor-DNS-BIND-en-Slackware-y-Solaris-AYSR
+	url = https://github.com/JuanGuayazanC/Servidor-DNS-BIND-en-Slackware-y-Solaris-AYSR.git
+	branch = main
+[submodule "Laboratorios/2025-2/Servicios-de-Aplicacion-y-Cableado-Estructurado-AYSR"]
+	path = Laboratorios/2025-2/Servicios-de-Aplicacion-y-Cableado-Estructurado-AYSR
+	url = https://github.com/JuanGuayazanC/Servicios-de-Aplicacion-y-Cableado-Estructurado-AYSR.git
+	branch = main
+[submodule "Laboratorios/2025-2/Bases-de-Datos-en-Red-y-en-Azure-AYSR"]
+	path = Laboratorios/2025-2/Bases-de-Datos-en-Red-y-en-Azure-AYSR
+	url = https://github.com/JuanGuayazanC/Bases-de-Datos-en-Red-y-en-Azure-AYSR.git
+	branch = main
+[submodule "Laboratorios/2025-2/Routers-y-Hosts-Virtuales-en-Apache-y-Nginx-AYSR"]
+	path = Laboratorios/2025-2/Routers-y-Hosts-Virtuales-en-Apache-y-Nginx-AYSR
+	url = https://github.com/JuanGuayazanC/Routers-y-Hosts-Virtuales-en-Apache-y-Nginx-AYSR.git
+	branch = main
+[submodule "Laboratorios/2025-2/Diagnostico-de-Red-SNMP-y-Traceroute-AYSR"]
+	path = Laboratorios/2025-2/Diagnostico-de-Red-SNMP-y-Traceroute-AYSR
+	url = https://github.com/JuanGuayazanC/Diagnostico-de-Red-SNMP-y-Traceroute-AYSR.git
+	branch = main
+[submodule "Laboratorios/2025-2/VLANs-Enlace-Troncal-y-Router-WiFi-AYSR"]
+	path = Laboratorios/2025-2/VLANs-Enlace-Troncal-y-Router-WiFi-AYSR
+	url = https://github.com/JuanGuayazanC/VLANs-Enlace-Troncal-y-Router-WiFi-AYSR.git
+	branch = main
+[submodule "Laboratorios/2026-1/Plataforma-Base-Windows-Server-y-Android-AYSR"]
+	path = Laboratorios/2026-1/Plataforma-Base-Windows-Server-y-Android-AYSR
+	url = https://github.com/JuanGuayazanC/Plataforma-Base-Windows-Server-y-Android-AYSR.git
+	branch = main
+[submodule "Laboratorios/2026-1/Configuracion-de-SO-y-Shell-Scripting-AYSR"]
+	path = Laboratorios/2026-1/Configuracion-de-SO-y-Shell-Scripting-AYSR
 	url = https://github.com/JuanGuayazanC/Configuracion-de-SO-y-Shell-Scripting-AYSR.git
 	branch = main
-[submodule "Laboratorios/Plataforma-Base-Windows-Server-y-Android-AYSR"]
-	path = Laboratorios/Plataforma-Base-Windows-Server-y-Android-AYSR
-	url = https://github.com/JuanGuayazanC/Plataforma-Base-Windows-Server-y-Android-AYSR.git
+[submodule "Laboratorios/2026-1/Plataforma-Base-y-Servidor-DNS-AYSR"]
+	path = Laboratorios/2026-1/Plataforma-Base-y-Servidor-DNS-AYSR
+	url = https://github.com/JuanGuayazanC/Plataforma-Base-y-Servidor-DNS-AYSR.git
+	branch = main
+[submodule "Laboratorios/2026-1/Capa-de-Aplicacion-y-Capa-Fisica-AYSR"]
+	path = Laboratorios/2026-1/Capa-de-Aplicacion-y-Capa-Fisica-AYSR
+	url = https://github.com/JuanGuayazanC/Capa-de-Aplicacion-y-Capa-Fisica-AYSR.git
+	branch = main
+[submodule "Laboratorios/2026-1/Protocolos-de-Red-para-Bases-de-Datos-AYSR"]
+	path = Laboratorios/2026-1/Protocolos-de-Red-para-Bases-de-Datos-AYSR
+	url = https://github.com/JuanGuayazanC/Protocolos-de-Red-para-Bases-de-Datos-AYSR.git
+	branch = main
+[submodule "Laboratorios/2026-1/Servidores-Web-Nginx-y-Apache-AYSR"]
+	path = Laboratorios/2026-1/Servidores-Web-Nginx-y-Apache-AYSR
+	url = https://github.com/JuanGuayazanC/Servidores-Web-Nginx-y-Apache-AYSR.git
+	branch = main
+[submodule "Laboratorios/2026-1/Infraestructura-Basica-y-Capa-de-Red-AYSR"]
+	path = Laboratorios/2026-1/Infraestructura-Basica-y-Capa-de-Red-AYSR
+	url = https://github.com/JuanGuayazanC/Infraestructura-Basica-y-Capa-de-Red-AYSR.git
+	branch = main
+[submodule "Laboratorios/2026-1/Capa-de-Enlace-y-Aplicacion-AYSR"]
+	path = Laboratorios/2026-1/Capa-de-Enlace-y-Aplicacion-AYSR
+	url = https://github.com/JuanGuayazanC/Capa-de-Enlace-y-Aplicacion-AYSR.git
 	branch = main
